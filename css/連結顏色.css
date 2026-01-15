@@ -1,0 +1,58 @@
+body,
+html {
+  height: 100%;
+  margin: 0;
+  font-family: Arial;
+}
+
+/* Style tab links */
+.tablink {
+  /* background-color: #493939; */
+  background-image: url(../photo/tabs.png);
+  color: white;
+  float: left;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 14px 16px;
+  width: 25%;
+
+}
+
+.tablink:hover {
+  background-color: #534f4f;
+}
+
+.tabcontent {
+  color: rgb(0, 0, 0);
+  display: none;
+  /* padding: 100px 20px; */
+  padding: 0px;
+  height: 100%;
+}
+
+
+
+#Home {
+  background-color: rgb(255, 255, 255);
+}
+
+#Cloth {
+  background-color: rgb(255, 255, 255);
+}
+
+#pants {
+  background-color: rgb(255, 255, 255);
+}
+
+#shoes {
+  background-color: rgb(255, 255, 255);
+}
+
+.status {
+  font-size: 47px;
+  text-align: center;
+  color: rgb(72, 24, 72);
+}
+
+

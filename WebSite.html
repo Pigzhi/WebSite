@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MaplePIGStory</title>
+    <link rel="stylesheet" href="./css/連結顏色.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="./css/小圖示.css">
+    <link rel="stylesheet" href="/css/響應式.css">
+    <link rel="stylesheet" href="./css/幻燈片.css">
+    <link rel="stylesheet" href="./css/公告.css">
+    <link rel="stylesheet" href="./css/字體.css">
+    <link rel="stylesheet" href="./css/dowloadsite.css">
+    <link rel="stylesheet" href="./css/jobs.css">
+    <script src="./_js/jquery-3.7.1.js"></script>
+    <script src="./_js/sweetalert2.all.min.js"></script>
+    <link rel="stylesheet" href="./_js/sweetalert2.css">
+
+    <style>
+        body {
+            padding-top: 80px;
+            /* 按鈕被上面蓋掉了 新增一個高度 */
+        }
+    </style>
+</head>
+
+<body>
+
+
+
+
+
+    <!--  -->
+    <div class="header">
+
+        <div>
+            <!-- 會至頂的圖 -->
+            <!-- <a href=""></a> -->
+            <nav class="TOP" style="color: transparent;">.</nav>
+            
+            
+            <!-- 這個沒用到 三個小圖示 -->
+            <!-- <div class="top-right-icons">
+                <a href="#login" class="icon-btn" title="登入"><i class="fas fa-user"></i></a>
+                <a href="#cart" class="icon-btn" title="購物車"><i class="fas fa-shopping-cart"></i></a>
+                <a href="#search" class="icon-btn" title="搜尋"><i class="fas fa-search"></i></a>
+            </div> -->
+        </div>
+        <hr style="border: 60px;">
+    </div>
+    <div>
+        <!-- 上層圖片 -->
+        <nav class="TOP1" style="color: transparent;">.</nav>
+    </div>
+
+    <div class="tab-buttons">
+        <button class="tablink" onclick="openPage('Home', this, 'red')" id="defaultOpen">首頁</button>
+        <button class="tablink" onclick="openPage('Cloth', this, 'green')">NEW更新消息</button>
+        <button class="tablink" onclick="openPage('pants', this, 'blue')">更新檔案</button>
+        <button class="tablink" onclick="openPage('shoes', this, 'orange')">職業介紹</button>
+    </div>
+    <!-- 首頁的頁面 -->
+    <div id="Home" class="tabcontent">
+        <!-- 幻燈片 -->
+        <div class="slideshow-container">
+
+            <div class="mySlides fade">
+                <div class="numbertext">1/4</div>
+                <img src="./photo/登入畫面.png" style="width:100%;">
+            </div>
+
+            <div class="mySlides fade">
+                <div class="numbertext">2/4</div>
+                <img src="./photo/新手島.png" style="width: 100%;">
+            </div>
+
+            <div class="mySlides fade">
+                <div class="numbertext">3/4</div>
+                <img src="./photo/party.png" style="width: 100%;">
+            </div>
+
+            <div class="mySlides fade">
+                <div class="numbertext">4/4</div>
+                <img src="./photo/小巴.png" style="width: 100%;">
+            </div>
+            <a class="prev" onclick="plusSlides(-1)"></a>
+            <a class="next" onclick="plusSlides(1)"></a>
+        </div>
+        <br>
+        <div style="text-align: center;">
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+            <span class="dot" onclick="currentSlide(4)"></span>
+        </div>
+
+        <br><br><br><br><br>
+
+        <!-- 公告欄 -->
+        <div class="all-tab">
+            <div class="tabs">
+                <a class="tabs-size" href=""> 公告欄 </a>
+            </div>
+            <div class="big-line">
+                <a class="lines"
+                    href="javascript:void(0)" onclick="openPage('pants', document.querySelector('.tablink:nth-child(3)'), 'blue')">
+                    <div class="lines-1">2025/10/15</div>
+                    <div class="lines-2">更新</div>
+                    <div class="lines-3">v114版本更新檔</div>
+                </a>
+                <a class="lines" href="javascript:void(0)" onclick="openPage('Cloth', document.querySelector('.tablink:nth-child(2)'), 'green')">
+                    <div class="lines-1">2025/10/01</div>
+                    <div class="lines-updata">活動</div>
+                    <div class="lines-3 Activity">【地球防衛總部的怪物們】 news</div>
+                </a>
+                <a class="lines"
+                    href="javascript:void(0)" onclick="openPage('pants', document.querySelector('.tablink:nth-child(3)'), 'blue')">
+                    <div class="lines-1">2025/09/13</div>
+                    <div class="lines-2">更新</div>
+                    <div class="lines-3">v113.1版本更新檔</div>
+                </a>
+                <a class="lines"
+                    href="javascript:void(0)" onclick="openPage('pants', document.querySelector('.tablink:nth-child(3)'), 'blue')">
+                    <div class="lines-1">2025/09/01</div>
+                    <div class="lines-2">更新</div>
+                    <div class="lines-3">v113版本更新檔</div>
+                </a>
+                <a class="lines"
+                    href="javascript:void(0)" onclick="openPage('pants', document.querySelector('.tablink:nth-child(3)'), 'blue')">
+                    <div class="lines-1">2025/08/05</div>
+                    <div class="lines-2">更新</div>
+                    <div class="lines-3">v112版本更新檔</div>
+                </a>
+                <a class="lines" href="http://127.0.0.1:5500/Fix.html" target="_blank">
+                    <div class="lines-1">2025/08/04</div>
+                    <div class="lines-important">重要</div>
+                    <div class="lines-3 fixtime">2025/08/04 維修時間 (am9:00~pm1:00)</div>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 第二頁 -->
+    <div id="Cloth" class="tabcontent">
+        <h3 class="status">更新消息</h3>
+        <div style="padding: 30px;">
+            <p style="font-size: 25px;">一、活動內容</p>
+            <p>
+                <span style="color: rgb(91, 91, 211);">
+                    <span style="font-size: 20px;">
+                        <strong>【地球防衛總部的怪物們】</strong>
+                    </span>
+                </span>
+                <span style="color: rgb(247, 71, 100);">
+                    <span style="font-size: 15px;">
+                        <strong>news</strong>
+                    </span>
+                </span>
+            </p>
+            <p>
+                <span style="color: rgb(244, 35, 28);">
+                    <span style="font-size: 15px;">
+                        <strong>活動時間：2025/10/16(四)維護後 ~ 2025/11/25 (二)23:59</strong>
+                    </span>
+                </span>
+            </p>
+            <p>
+                <span style="color: rgb(0, 0, 0);">
+                    <span style="font-size: 15px;">
+                        <span>好評加開到11/25，</span>
+                    </span>
+                </span>
+            </p>
+            <p>
+                <span style="color: rgb(0, 0, 0);">
+                    <span style="font-size: 15px;">
+                        <span>可以一直一直一直玩到9999天，</span>
+                    </span>
+                </span>
+            </p>
+            <p>
+                <span style="color: rgb(0, 0, 0);">
+                    <span style="font-size: 15px;">
+                        <span>但只能解成就和兌換限定特效。</span>
+                    </span>
+                </span>
+            </p>
+            <p>
+                <span style="color: rgb(91, 91, 211);">
+                    <span style="font-size: 25px;">
+                        <strong>【次元的鬧鬼宅邸】</strong>
+                    </span>
+                </span>
+                <span style="color: rgb(247, 71, 100);">
+                    <span style="font-size: 15px;">
+                        <strong>news</strong>
+                    </span>
+                </span>
+            </p>
+            <p>
+                <span style="color: rgb(244, 35, 28);">
+                    <span style="font-size: 15px;">
+                        <strong>活動時間：2025/10/20(日)維護後 ~ 2025/11/04 (二)23:59</strong>
+                    </span>
+                </span>
+            </p>
+            <p>
+                <span style="color: rgb(0, 0, 0);">
+                    <span style="font-size: 15px;">
+                        <span>不是黑暗鬼屋，這是鬧鬼宅邸，</span>
+                    </span>
+                </span>
+            </p>
+            <p>
+                <span style="color: rgb(0, 0, 0);">
+                    <span style="font-size: 15px;">
+                        <span>達成指定條件，可以獲得時裝、騎寵、聊天貼圖、背景交換券。</span>
+                    </span>
+                </span>
+            </p>
+
+            <p style="font-size: 25px;">二、遊戲修正</p>
+            <p>
+                <span style="color: rgb(0, 0, 0);">
+                    <span style="font-size: 17px;">
+                        <span>1. 若已經持有<黃金菇菇戒指>，使用道具<黃金菇菇戒指交換券>時，未顯示正確的只能持有一個戒指的警告訊息。</span>
+                    </span>
+                </span>
+            </p>
+            <p>
+                <span style="color: rgb(0, 0, 0);">
+                    <span style="font-size: 17px;">
+                        <span>2. 技能<黎明神盾>的血量顏色，調整為黃色。</span>
+                    </span>
+                </span>
+            </p>
+            <p style="font-size: 25px;">三、技能改動</p>
+            <p>
+                <span style="color: rgb(0, 0, 0);">
+                    <span style="font-size: 17px;">
+                        <span>1. 主教技能<天怒>的攻擊倍數提高，倍率由:1100調整為1300，次數由1次調整為2次。</span>
+                    </span>
+                </span>
+            </p>
+            <p>
+                <span style="color: rgb(0, 0, 0);">
+                    <span style="font-size: 17px;">
+                        <span>1. 龍騎士技能<槍連擊>的攻擊段數提高，次數由原本3次調整為5次。</span>
+                    </span>
+                </span>
+            </p>
+            <br><br><br><br><br>
+        </div>
+    </div>
+    <!-- 第三頁 -->
+    <div style="background-color: rgb(220, 213, 213);" id="pants" class="tabcontent">
+        <div class="title-dowload">
+            <img style="max-width: 100%;max-height: 100%;height: auto;" src="./photo/download.png" alt="">
+        </div>
+        <div class="left-right">
+
+            <div>
+                <table class="table">
+                    <tr style="background-color: brown;">
+                        <th>No.</th>
+                        <th>名稱</th>
+                        <th>大小</th>
+                        <th>下載點</th>
+                    </tr>
+                    <tr>
+                        <td class="table-1">1</td>
+                        <td class="table-2">【遊戲主程式】V113</td>
+                        <td class="table-3">54.87GB</td>
+                        <td class="table-4"><a
+                                href="https://maplestory-download.beanfun.com/maplestory/download/274eFMKQQnWC8gV/0kwZd7HLNh9u/MaplePatch273to274.zip"
+                                target="_blank">
+                                <img src="./photo/icon.png" alt="圖片咧??">
+                            </a></td>
+                    </tr>
+                </table>
+            </div>
+            <div>
+                <table class="table">
+                    <tr style="background-color: brown;">
+                        <th>No.</th>
+                        <th>名稱</th>
+                        <th>大小</th>
+                        <th>下載點</th>
+                    </tr>
+                    <tr>
+                        <td class="table-1">1</td>
+                        <td class="table-2">【遊戲載點】v113.2 手動更新</td>
+                        <td class="table-3">1.87GB</td>
+                        <td class="table-4"><a
+                                href="https://maplestory-download.beanfun.com/maplestory/download/274eFMKQQnWC8gV/0kwZd7HLNh9u/MaplePatch273to274.zip"
+                                target="_blank">
+                                <img src="./photo/icon.png" alt="圖片咧??">
+                            </a></td>
+                    </tr>
+                    <tr>
+                        <td class="table-1">2</td>
+                        <td class="table-2">【遊戲載點】v113.1~v113.2 手動更新</td>
+                        <td class="table-3">2.87GB</td>
+                        <td class="table-4"><a
+                                href="https://maplestory-download.beanfun.com/maplestory/download/274eFMKQQnWC8gV/0kwZd7HLNh9u/MaplePatch273to274.zip"
+                                target="_blank">
+                                <img src="./photo/icon.png" alt="圖片咧??">
+                            </a></td>
+                    </tr>
+                    <tr>
+                        <td class="table-1">3</td>
+                        <td class="table-2">【遊戲載點】v112~v113.2 手動更新</td>
+                        <td class="table-3">3.87GB</td>
+                        <td class="table-4"><a
+                                href="https://maplestory-download.beanfun.com/maplestory/download/274eFMKQQnWC8gV/0kwZd7HLNh9u/MaplePatch273to274.zip"
+                                target="_blank">
+                                <img src="./photo/icon.png" alt="圖片咧??">
+                            </a></td>
+                    </tr>
+                    <tr>
+                        <td class="table-1">3</td>
+                        <td class="table-2">【遊戲載點】v63~v113.2 手動更新</td>
+                        <td class="table-3">24.87GB</td>
+                        <td class="table-4"><a
+                                href="https://maplestory-download.beanfun.com/maplestory/download/274eFMKQQnWC8gV/0kwZd7HLNh9u/MaplePatch273to274.zip"
+                                target="_blank">
+                                <img src="./photo/icon.png" alt="圖片咧??">
+                            </a></td>
+                    </tr>
+                </table>
+            </div>
+
+        </div>
+    </div>
+    <!-- 第四頁 -->
+    <div id="shoes" class="tabcontent">
+        <section class="block-jobs"><!-- 整塊的放圖片用 -->
+            <div class="title-dowload-1">
+                <img src="./photo/職業介紹.png">
+            </div>
+            <div class="overlay"> </div> <!--遮罩-->
+            <div class="pop"><!--彈出的框-->
+                <span class="close-btn">&times;</span>
+                <p></p>
+            </div>
+            <div>
+                <div class="jobs">
+                    <div class="jobs-fa">
+                        <div class="jobs-1">
+                            <!-- data-* 加上不同的資料就可以控制內容 -->
+                            <img src="./photo/聖騎士.png" class="jobs-son"
+                            data-title="聖騎士"
+                            data-text="擁有優秀的防禦屬性，高防禦能力、強大的單體攻擊技能和屬性剋制能力，保護隊友免受敵方攻擊。在團隊中可以擔任坦克角色，高防禦不僅提升了生存能力，也讓聖騎士能夠在戰鬥中更為主動，積極參與攻擊，面對敵人時能夠承受大量傷害，成為玩家們在冒險旅程中的重要夥伴。"
+                            data-image="photo/彈框1.jpg"
+                            data-bg="photo/彈框1-1.jpg"
+                            >
+                        </div>
+                    </div>
+                    <div class="jobs-fa">
+                        <div class="jobs-1">
+                            <img src="./photo/主教.png" class="jobs-son"
+                            data-title="主教"
+                            data-text="主教擁有強大的支援技能，可以為隊友提供多種增益效果，一個兼具攻擊與支援能力的職業，擁有多樣化的技能和獨特的角色定位。作為一名主教，不僅能夠在戰鬥中提供強大的單體攻擊，還能為隊友提供重要的支援，提升整體團隊的作戰效率，攻擊技能不僅威力強大，還能有效地針對單一目標進行持續打擊，這在許多高難度戰鬥中是非常關鍵的。"
+                            data-image="photo/彈框2.jpg"
+                            data-bg="/photo/彈框2-2.jpg">
+                            
+                        </div>
+                    </div>
+                    <div class="jobs-fa">
+                        <div class="jobs-1">
+                            <img src="./photo/冰雷.png" class="jobs-son"
+                            data-title="冰雷"
+                            data-text="以群體攻擊為主的職業，掌控雷電的戰場霸主，主要技能具備傳導效果，能夠同時攻擊多個目標，使其在打怪時效率極高，成長速度快。在面對成群的敵人時，依然能夠輕鬆取勝，擁有瞬間移動技能，使得在戰鬥中可以迅速改變位置，能夠靈活應對各種情況，適合那些喜歡快速清怪和靈活操作的玩家。"
+                            data-image="photo/彈框3.jpg"
+                            data-bg="/photo/彈框3-3.jpg">
+                        </div>
+                    </div>
+                    <div class="jobs-fa">
+                        <div class="jobs-1">
+                            <img src="./photo/箭神.png" class="jobs-son"
+                            data-title="箭神"
+                            data-text="擁有強大的單體攻擊技能，能在瞬間削減敵人的生命值，能顯著提高隊伍成員的暴擊機率和暴擊傷害。是團隊中關鍵的角色，在面對強敵或Boss時是不可或缺的重要力量。雖然機動能力相對較低，但透過合理的技能搭配和戰術運用，箭神仍然可以在戰場上靈活應對各種挑戰。"
+                            data-image="photo/彈框4.jpg"
+                            data-bg="/photo/彈框4-4.jpg">
+                        </div>
+                    </div>
+                    <div class="jobs-fa">
+                        <div class="jobs-1">
+                            <img src="./photo/夜使者.png" class="jobs-son"
+                            data-title="夜使者"
+                            data-text="作為盜賊職業的四轉職業，以卓越的機動性和強大的單體攻擊能力而受到玩家的青睞。這個職業不僅擁有獨特的技能組合，還能在戰鬥中展現出極高的靈活性和爆發力，讓每一位玩家都能感受到成為暗影刺客的快感。夜使者的攻擊技能以單體攻擊為主，在面對強大的敵人時，能夠在短時間內造成大量傷害。這種高效的輸出能力讓夜使者在團隊戰鬥中扮演著關鍵角色，尤其是在需要迅速擊破敵方核心目標時。"
+                            data-image="photo/彈框5.jpg"
+                            data-bg="/photo/彈框5-5.jpg">
+                        </div>
+                    </div>
+                    <div class="jobs-fa">
+                        <div class="jobs-1">
+                            <img src="./photo/拳霸.png" class="jobs-son"
+                            data-title="拳霸"
+                            data-text="拳霸以力量和速度著稱的戰士，當能量滿時，拳霸可以變身，釋放出更為強大的技能，瞬間改變戰局，擅長於單體及群體混合攻擊。變身後移動速度將顯著提高，能靈活地躲避攻擊，保持生存能力，在戰場上如同閃電般迅捷，能夠快速接近敵人進行致命一擊，在面對多個敵人時，拳霸能夠發揮出色的戰鬥能力，迅速削弱敵方的防線。"
+                            data-image="photo/彈框6.jpg"
+                            data-bg="/photo/彈框6-6.jpg">           
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        function openPage(pageName, Element, color) {
+            let i, tabcontent, tablink;
+            tabcontent = document.getElementsByClassName("tabcontent");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].style.display = "none";
+            }
+
+            tablinks = document.getElementsByClassName("tablink");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].style.backgroundColor = "";
+            }
+            document.getElementById(pageName).style.display = "block";
+            Element.style.backgroundColor = color;
+        }
+
+        document.getElementById("defaultOpen").click();
+
+
+        let ScrollTop = 0;
+        let hideTimeout;
+
+        window.addEventListener("scroll", function () {  //滾動時執行!
+            const header = document.querySelector(".header"); //qu選取第一個類別的元素
+            const currentScroll = window.scrollY; //js的屬性 回傳捲到頁面頂住的距離
+
+            if (currentScroll <= 0) {
+                header.classList.remove("hide"); //移除隱藏
+                clearTimeout(hideTimeout); //取消延遲
+                return;
+            }
+
+            // 往下滑
+            if (currentScroll > ScrollTop) {
+                clearTimeout(hideTimeout);
+                hideTimeout = setTimeout(() => {
+                    header.classList.add("hide");
+                }, 600);
+            } else {
+                header.classList.remove("hide"); // 上滑馬上顯示
+                clearTimeout(hideTimeout);
+            }
+
+            ScrollTop = currentScroll;
+        });
+
+        //幻燈片的js
+        let slideIndex = 0;
+        showSlides();
+
+        function showSlides(n) {
+            let i;
+            let slides = document.getElementsByClassName("mySlides");
+            let dots = document.getElementsByClassName("dot");
+            for (i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+            slideIndex++;
+            if (slideIndex > slides.length) { slideIndex = 1 }
+            for (i = 0; i < dots.length; i++) {
+                dots[i].className = dots[i].className.replace(" active", "");
+            }
+            slides[slideIndex - 1].style.display = "block";
+            dots[slideIndex - 1].className += " active";
+            setTimeout(showSlides, 2000);
+        }
+        // news
+        // $('#news').append(`<li>${new1}</li>`)
+
+        // jobs 滑鼠摸了的反應
+        const jobs1 = document.querySelectorAll('.jobs-1')
+        // console.log(jobs1);
+        jobs1.forEach(box => {
+            const img = box.querySelector('img')
+            console.log(img);
+            box.addEventListener('mouseenter', function () {
+                img.style.transform = 'scale(1.2)';
+                img.style.filter = 'brightness(1.3)';
+                box.style.transform = 'translateY(-40px)'
+                box.style.boxShadow =
+                    '0px 0px 30px rgba(2, 199, 249, 0.4),' +
+                    '0px 0px 60px rgba(16, 170, 235, 0.6),' +
+                    '0px 0px 90px rgba(52, 32, 299, 0.8)';
+                console.log(img.style.boxShadow);
+
+
+            });
+            box.addEventListener('mouseleave', function () {
+                img.style.transform = 'scale(1.0)';
+                img.style.filter = 'brightness(1)';
+                box.style.transform = 'translateY(0px)'
+                box.style.boxShadow = '0 4px 10px rgba(0,0,0,0.2)';
+            })
+
+        })
+
+        //彈出框
+
+        $(function () {
+            $('.jobs-son').click(function () {
+                    let title =$(this).data('title'); //從上面的data-title取資料
+                    let text = $(this).data('text');//依樣
+                    let imageUrl = $(this).data('image');
+                    let bgImage = $(this).data('bg'); 
+                    let background = `url(${bgImage})`
+                    let boxShadow = $(this).data('box-shadow');
+                Swal.fire({
+                    title: title,
+                    text: text ,
+                    imageUrl: imageUrl ,
+                    imageWidth: 1800, //好像最大就那樣子調不瞭
+                    imageHeight: 300,
+                    imageAlt: "Custom image",
+                    //backdrop: background,
+                    backdrop: ` rgba(22, 21, 21 , 0.8)  `,
+                    background: background,
+                    color: "#ffffff",         
+                });
+            })
+        })
+
+
+        // Swal.fire({
+        //             title: "Sweet!",
+        //             text: "Modal with a custom image.Modal with a custom image.Modal with a custom image.",
+        //             imageUrl: 'photo/彈框1.jpg',
+        //             imageWidth: 1800,
+        //             imageHeight: 300,
+        //             imageAlt: "Custom image",
+        //             backdrop: ` rgba(22, 21, 21 , 0.8)  `,
+        //             background: "url(photo/彈框1-1.jpg)",
+        //             color: "#ffffff"
+        
+        // $(function () {
+        //     $('.jobs-fa').click(function () {
+        //         const text = $(this).data('text');
+        //         //    console.log(text);
+        //         $('.pop p').text(text);
+        //         $('.overlay').fadeIn(600);
+        //         $('.pop').css('display', 'block')
+
+        //         setTimeout(() => {
+        //             $('.pop').addClass('show')
+        //         }, 10);
+        //     })
+        //     //關閉
+        //     $('.overlay,.close-btn').click(function () {
+        //         $('.pop').removeClass('show');
+        //         setTimeout(() => {
+        //             $('.pop').css('display', 'none');
+        //             $('.overlay').fadeOut(200);
+        //         }, 300);
+        //     })
+        // })
+
+
+    </script>
+</body>
+
+</html>
